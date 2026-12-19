@@ -1,0 +1,569 @@
+{
+  "tool": "variant-judge",
+  "version": "0.1.1",
+  "title": "TEST_FITTIZIO_confronto_dati_sufficienti",
+  "variants": [
+    "A",
+    "B"
+  ],
+  "rules": {
+    "min_pairs": 10,
+    "max_excluded_share": 0.2,
+    "alpha": 0.05
+  },
+  "inputs": {
+    "plan": {
+      "name": "plan.toml",
+      "sha256": "8fc2bd8dfd7884af69c578cf27ec18e708ecc5d814542d090dd78126a0430e9e"
+    },
+    "runs": {
+      "name": "runs.csv",
+      "sha256": "e24622eee8b1ebbb04418ecb20ff428fca65cf23b70affd0058f20ecaa36a56a"
+    }
+  },
+  "verdict": {
+    "reached": true,
+    "measure": "completion_without_help",
+    "leader": "A",
+    "reasons": [],
+    "sign_test_p": 0.039062,
+    "overall_winner": null
+  },
+  "data": {
+    "planned": 14,
+    "paired": 14,
+    "excluded": 0,
+    "unplanned_runs": []
+  },
+  "separate_results": {
+    "A": {
+      "outcomes": {
+        "unaided": 12,
+        "aided": 1,
+        "failed": 1,
+        "missing": 0,
+        "non_equivalent": 0
+      },
+      "unaided_on_paired": 12,
+      "alone_unaided_on_paired": 8,
+      "aids": {
+        "n": 14,
+        "total": 3,
+        "median": 0.0
+      },
+      "errors": {
+        "n": 14,
+        "total": 10,
+        "median": 0.0
+      },
+      "median_time_s_both_unaided": 53.5,
+      "faster_in": 0
+    },
+    "B": {
+      "outcomes": {
+        "unaided": 5,
+        "aided": 6,
+        "failed": 3,
+        "missing": 0,
+        "non_equivalent": 0
+      },
+      "unaided_on_paired": 5,
+      "alone_unaided_on_paired": 1,
+      "aids": {
+        "n": 14,
+        "total": 12,
+        "median": 1.0
+      },
+      "errors": {
+        "n": 14,
+        "total": 19,
+        "median": 1.0
+      },
+      "median_time_s_both_unaided": 35.5,
+      "faster_in": 4
+    }
+  },
+  "time_pairs": {
+    "both_unaided": 4,
+    "timed": 4,
+    "ties": 0
+  },
+  "scenarios": [
+    {
+      "id": "TF-S01",
+      "fingerprint": "42f03567be8a",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 2,
+            "fingerprint": "42f03567be8a",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 40.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 3,
+            "fingerprint": "42f03567be8a",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 31.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S02",
+      "fingerprint": "db32ff1e7449",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 4,
+            "fingerprint": "db32ff1e7449",
+            "completed": true,
+            "aids": 0,
+            "errors": 1,
+            "time_s": 44.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "aided",
+          "reason": null,
+          "run": {
+            "line": 5,
+            "fingerprint": "db32ff1e7449",
+            "completed": true,
+            "aids": 1,
+            "errors": 1,
+            "time_s": 37.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S03",
+      "fingerprint": "19779509313f",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 6,
+            "fingerprint": "19779509313f",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 52.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 7,
+            "fingerprint": "19779509313f",
+            "completed": true,
+            "aids": 0,
+            "errors": 1,
+            "time_s": 35.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S04",
+      "fingerprint": "cfad4e6a80f3",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 8,
+            "fingerprint": "cfad4e6a80f3",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 47.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "failed",
+          "reason": null,
+          "run": {
+            "line": 9,
+            "fingerprint": "cfad4e6a80f3",
+            "completed": false,
+            "aids": 1,
+            "errors": 3,
+            "time_s": 90.0,
+            "notes": "TEST_FITTIZIO_nota_04"
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S05",
+      "fingerprint": "4970f2b24d61",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 10,
+            "fingerprint": "4970f2b24d61",
+            "completed": true,
+            "aids": 0,
+            "errors": 2,
+            "time_s": 61.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 11,
+            "fingerprint": "4970f2b24d61",
+            "completed": true,
+            "aids": 0,
+            "errors": 1,
+            "time_s": 42.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S06",
+      "fingerprint": "af99021f66c0",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 12,
+            "fingerprint": "af99021f66c0",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 39.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "aided",
+          "reason": null,
+          "run": {
+            "line": 13,
+            "fingerprint": "af99021f66c0",
+            "completed": true,
+            "aids": 2,
+            "errors": 2,
+            "time_s": 48.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S07",
+      "fingerprint": "2f49fd9031b8",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 14,
+            "fingerprint": "2f49fd9031b8",
+            "completed": true,
+            "aids": 0,
+            "errors": 1,
+            "time_s": 58.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "aided",
+          "reason": null,
+          "run": {
+            "line": 15,
+            "fingerprint": "2f49fd9031b8",
+            "completed": true,
+            "aids": 1,
+            "errors": 2,
+            "time_s": 45.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S08",
+      "fingerprint": "7ffad4f1bf37",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 16,
+            "fingerprint": "7ffad4f1bf37",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 43.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "failed",
+          "reason": null,
+          "run": {
+            "line": 17,
+            "fingerprint": "7ffad4f1bf37",
+            "completed": false,
+            "aids": 0,
+            "errors": 2,
+            "time_s": 95.0,
+            "notes": "TEST_FITTIZIO_nota_08"
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S09",
+      "fingerprint": "31028dc4013a",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 18,
+            "fingerprint": "31028dc4013a",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 49.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "aided",
+          "reason": null,
+          "run": {
+            "line": 19,
+            "fingerprint": "31028dc4013a",
+            "completed": true,
+            "aids": 1,
+            "errors": 1,
+            "time_s": 40.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S10",
+      "fingerprint": "b80964488520",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 20,
+            "fingerprint": "b80964488520",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 55.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 21,
+            "fingerprint": "b80964488520",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 36.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S11",
+      "fingerprint": "52f96a9e720d",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 22,
+            "fingerprint": "52f96a9e720d",
+            "completed": true,
+            "aids": 0,
+            "errors": 1,
+            "time_s": 46.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "aided",
+          "reason": null,
+          "run": {
+            "line": 23,
+            "fingerprint": "52f96a9e720d",
+            "completed": true,
+            "aids": 2,
+            "errors": 1,
+            "time_s": 51.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S12",
+      "fingerprint": "96854e4b0234",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 24,
+            "fingerprint": "96854e4b0234",
+            "completed": true,
+            "aids": 0,
+            "errors": 0,
+            "time_s": 50.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "aided",
+          "reason": null,
+          "run": {
+            "line": 25,
+            "fingerprint": "96854e4b0234",
+            "completed": true,
+            "aids": 1,
+            "errors": 0,
+            "time_s": 39.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S13",
+      "fingerprint": "17bc3a2f7a7c",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "aided",
+          "reason": null,
+          "run": {
+            "line": 26,
+            "fingerprint": "17bc3a2f7a7c",
+            "completed": true,
+            "aids": 1,
+            "errors": 2,
+            "time_s": 80.0,
+            "notes": ""
+          }
+        },
+        "B": {
+          "outcome": "unaided",
+          "reason": null,
+          "run": {
+            "line": 27,
+            "fingerprint": "17bc3a2f7a7c",
+            "completed": true,
+            "aids": 0,
+            "errors": 1,
+            "time_s": 44.0,
+            "notes": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "TF-S14",
+      "fingerprint": "2fdeb4f7012f",
+      "paired": true,
+      "excluded_reason": null,
+      "cells": {
+        "A": {
+          "outcome": "failed",
+          "reason": null,
+          "run": {
+            "line": 28,
+            "fingerprint": "2fdeb4f7012f",
+            "completed": false,
+            "aids": 2,
+            "errors": 3,
+            "time_s": 120.0,
+            "notes": "TEST_FITTIZIO_nota_14"
+          }
+        },
+        "B": {
+          "outcome": "failed",
+          "reason": null,
+          "run": {
+            "line": 29,
+            "fingerprint": "2fdeb4f7012f",
+            "completed": false,
+            "aids": 3,
+            "errors": 4,
+            "time_s": 130.0,
+            "notes": "TEST_FITTIZIO_nota_14"
+          }
+        }
+      }
+    }
+  ]
+}

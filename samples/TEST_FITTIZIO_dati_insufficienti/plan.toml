@@ -1,0 +1,47 @@
+title = "TEST_FITTIZIO_confronto_dati_insufficienti"
+variants = ["A", "B"]
+
+[rules]
+min_pairs = 10
+max_excluded_share = 0.2
+alpha = 0.05
+
+[[scenario]]
+id = "TF-S01"
+task = "TEST_FITTIZIO_compito_01"
+criteria = ["TEST_FITTIZIO_criterio_01_1", "TEST_FITTIZIO_criterio_01_2"]
+
+[[scenario]]
+id = "TF-S02"
+task = "TEST_FITTIZIO_compito_02"
+criteria = ["TEST_FITTIZIO_criterio_02_1", "TEST_FITTIZIO_criterio_02_2"]
+
+[[scenario]]
+id = "TF-S03"
+task = "TEST_FITTIZIO_compito_03"
+criteria = ["TEST_FITTIZIO_criterio_03_1", "TEST_FITTIZIO_criterio_03_2"]
+
+[[scenario]]
+id = "TF-S04"
+task = "TEST_FITTIZIO_compito_04"
+criteria = ["TEST_FITTIZIO_criterio_04_1", "TEST_FITTIZIO_criterio_04_2"]
+
+[[scenario]]
+id = "TF-S05"
+task = "TEST_FITTIZIO_compito_05"
+criteria = ["TEST_FITTIZIO_criterio_05_1", "TEST_FITTIZIO_criterio_05_2"]
+
+[[scenario]]
+id = "TF-S06"
+task = "TEST_FITTIZIO_compito_06"
+criteria = ["TEST_FITTIZIO_criterio_06_1", "TEST_FITTIZIO_criterio_06_2"]
+
+[[scenario]]
+id = "TF-S07"
+task = "TEST_FITTIZIO_compito_07"
+criteria = ["TEST_FITTIZIO_criterio_07_1", "TEST_FITTIZIO_criterio_07_2"]
+
+[[scenario]]
+id = "TF-S08"
+task = "TEST_FITTIZIO_compito_08"
+criteria = ["TEST_FITTIZIO_criterio_08_1", "TEST_FITTIZIO_criterio_08_2"]

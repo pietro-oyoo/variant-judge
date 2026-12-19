@@ -1,0 +1,149 @@
+{
+  "project": "variant-judge",
+  "version": "0.1.1",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Studio OYOO",
+  "note": "SHA-256 of every file in the package except this one. The ZIP hash is in the separate verification report.",
+  "files": [
+    {
+      "path": ".claude/skills/variant-judge/SKILL.md",
+      "bytes": 2681,
+      "sha256": "b54bdecd512f0afcda71a38e15cfcc54e54e41684ea4d3ee547cc3df8f0630a5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1482,
+      "sha256": "a9d35111fe2769211a3a4709e1be94fda59ee5188b92cf180efe9d092904d5b7"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "988032825d2b26b406e0e7084d341f745563c074c6d06a969d2351ab00c882bc"
+    },
+    {
+      "path": "LIMITS.md",
+      "bytes": 2555,
+      "sha256": "5fc5e3cf2259926f8ed1e51be1f13370509942d10b09d1c852d6ca88ab9ccd6a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5662,
+      "sha256": "db3df8e6ea212cd1ee1b0626a08bf4e504119076c90ee52d0731447ed64dc48b"
+    },
+    {
+      "path": "docs/SPEC.md",
+      "bytes": 2586,
+      "sha256": "1290a99c86bfdf4d0cf57793972f0cf3317c24aac53d91229277d259fbac2585"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 650,
+      "sha256": "ccec37865288ec2d9153201c60232fa95acb74d6b9391817e2ca6370d9deff7c"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_insufficienti/plan.toml",
+      "bytes": 1225,
+      "sha256": "5892f9c097eb32017693399c629869eff807c38cee1c14841d72753537957914"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_insufficienti/report-en.md",
+      "bytes": 3128,
+      "sha256": "17e74c8ce2651bb7fb7faef1385388864d07764d45cf3ca698ae265e42f97cf9"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_insufficienti/report-it.md",
+      "bytes": 3310,
+      "sha256": "7932423009d9ed2888d9922ca82ec76f1513c847234f9a2f89afb4bd0c858d6a"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_insufficienti/report.json",
+      "bytes": 8009,
+      "sha256": "e3a3c599a643118f17d0a2a48f112a7a1715409bd20c18efab1c187f31e3f551"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_insufficienti/runs.csv",
+      "bytes": 614,
+      "sha256": "538a55c7d2dd18838bccd4d5e89f1eeb0185926753a7b59496647186ea3f9cfe"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_sufficienti/plan.toml",
+      "bytes": 2039,
+      "sha256": "8fc2bd8dfd7884af69c578cf27ec18e708ecc5d814542d090dd78126a0430e9e"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_sufficienti/report-en.md",
+      "bytes": 3669,
+      "sha256": "8ef863a9f5629fee16cc30115cbb537addec8796df1fb3177214ecda261ad92f"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_sufficienti/report-it.md",
+      "bytes": 3833,
+      "sha256": "8a0591c293fa3028583b05dc4ed7dd3008acf016580530e2e95aa173969cfa2e"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_sufficienti/report.json",
+      "bytes": 12749,
+      "sha256": "3e8f7a48bbb495c7740205884a1679d7e85cb3c761c7af43d090e72e763fd3b3"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_dati_sufficienti/runs.csv",
+      "bytes": 1098,
+      "sha256": "e24622eee8b1ebbb04418ecb20ff428fca65cf23b70affd0058f20ecaa36a56a"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/helpers.py",
+      "bytes": 459,
+      "sha256": "95002f2149c27c8fa6258b0526cd5a6f74f9333f5d8fc6453e80e05d297d66e2"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "bytes": 5971,
+      "sha256": "1ea3aacc487d07e0a9b89047896c19d61d871a15256b3791f64bf432338cb967"
+    },
+    {
+      "path": "tests/test_judge.py",
+      "bytes": 9300,
+      "sha256": "07d12750ca759683f7e2bd48032fb2edc7385f92039e9563fd690fb32074e10d"
+    },
+    {
+      "path": "variant_judge/__init__.py",
+      "bytes": 117,
+      "sha256": "42fd2816a5611f0eb0b7abac910e98ac7a87a7e982ef2a8eac6cddf6b19be55e"
+    },
+    {
+      "path": "variant_judge/__main__.py",
+      "bytes": 52,
+      "sha256": "13a1a5b340cdcfc1902b62be90e508c7c71886000d5bf087e7854aadf09fb35e"
+    },
+    {
+      "path": "variant_judge/cli.py",
+      "bytes": 4748,
+      "sha256": "091bcff3cbfa8c36177eb96fb4b86351c4cafd98141622d4a2bc4f5af72358bf"
+    },
+    {
+      "path": "variant_judge/demo.py",
+      "bytes": 4506,
+      "sha256": "cc799498cba97451354e894491c848d4ae8b8d91eca557f77504433fa24ead14"
+    },
+    {
+      "path": "variant_judge/judge.py",
+      "bytes": 5804,
+      "sha256": "38ee2d75067d2fdd526d340db98e87301b2b161f8b798807b0c6261e40f87487"
+    },
+    {
+      "path": "variant_judge/model.py",
+      "bytes": 8120,
+      "sha256": "ae83cf5bc3c47740422affbc8e74448e3d9fb7485ccdc267e3f87959662c0b94"
+    },
+    {
+      "path": "variant_judge/render.py",
+      "bytes": 13823,
+      "sha256": "17975fc48ebf259ca21e8f3ac9b732225424c6553417ddd1cbb904d45873f678"
+    }
+  ]
+}

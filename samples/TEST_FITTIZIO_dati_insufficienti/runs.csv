@@ -1,0 +1,16 @@
+scenario,variant,fingerprint,completed,aids,errors,time_s,notes
+TF-S01,A,42f03567be8a,yes,0,0,40,
+TF-S01,B,42f03567be8a,yes,1,1,55,
+TF-S02,A,db32ff1e7449,yes,0,1,42,
+TF-S02,B,db32ff1e7449,yes,0,0,38,
+TF-S03,A,19779509313f,yes,0,0,51,
+TF-S03,B,19779509313f,no,2,3,90,TEST_FITTIZIO_nota_03
+TF-S04,A,cfad4e6a80f3,yes,0,0,47,
+TF-S04,B,cfad4e6a80f3,yes,0,2,60,
+TF-S05,A,4970f2b24d61,yes,0,0,39,
+TF-S06,A,af99021f66c0,yes,,1,44,
+TF-S06,B,af99021f66c0,yes,0,0,41,
+TF-S07,A,2f49fd9031b8,yes,0,0,45,
+TF-S07,B,000000000000,yes,0,0,33,TEST_FITTIZIO_nota_07
+TF-S08,A,7ffad4f1bf37,yes,0,0,50,
+TF-S08,B,7ffad4f1bf37,yes,0,0,36,
